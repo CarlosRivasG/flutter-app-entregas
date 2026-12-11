@@ -1,0 +1,27 @@
+name: tachi_conductor
+description: App local de conductor Tachi con ruta y outbox SQLite offline.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^11.2.0
+  geolocator: ^14.1.2
+  http: ^1.6.0
+  image_picker: ^1.2.4
+  material_ui: ^1.1.0
+  path: ^1.9.1
+  sqflite: ^2.4.6
+  url_launcher: ^6.3.3
+  uuid: ^4.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.7
+flutter:
+  uses-material-design: true
